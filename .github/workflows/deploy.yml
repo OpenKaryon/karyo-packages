@@ -20,11 +20,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
-      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+      - name: Package the exact verified tree, including hidden files
+        run: tar --dereference --hard-dereference --directory site -cf "$RUNNER_TEMP/artifact.tar" .
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          path: site
-          include-hidden-files: true
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
           retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
   deploy:
     needs: verify
     runs-on: ubuntu-latest
