@@ -10,6 +10,11 @@ The archive targets Debian 13 (`trixie`), with amd64 and selected i386 runtime
 packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
+The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
+The first publication contains 86 packages; Debian and Ubuntu passed native
+HTTPS signature, by-hash and data-only keyring install/reinstall/purge checks.
+This qualifies archive delivery, not a Debian system upgrade on Ubuntu.
+
 ## Public identity
 
 UID: **Karyo Linux Archive Signing**, without email.
@@ -30,6 +35,17 @@ native APT, then explicitly copy its source example:
 ```sh
 sudo apt install ./karyo-archive-keyring_2026.11.29-1_amd64.deb
 sudo install -m 0644 /usr/share/doc/karyo-archive-keyring/examples/karyo.sources \
+  /etc/apt/sources.list.d/karyo.sources
+sudo apt update
+```
+
+Minimal images may configure dpkg to exclude `/usr/share/doc`. In that case,
+extract the example from the same already verified package and activate it:
+
+```sh
+example_dir=$(mktemp -d)
+dpkg-deb --extract ./karyo-archive-keyring_2026.11.29-1_amd64.deb "$example_dir"
+sudo install -m 0644 "$example_dir/usr/share/doc/karyo-archive-keyring/examples/karyo.sources" \
   /etc/apt/sources.list.d/karyo.sources
 sudo apt update
 ```
