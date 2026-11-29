@@ -42,7 +42,9 @@ def verify(site, channel, keyring):
         plain = Path(temporary) / 'Release'
         signature(release.with_name('InRelease'), output=plain)
         signature(release.with_name('Release.gpg'), release)
-        if plain.read_bytes() != release.read_bytes():
+        # Cleartext extraction can retain one separating LF between the signed
+        # text and armor. The detached signature above binds exact Release bytes.
+        if plain.read_bytes() not in (release.read_bytes(), release.read_bytes() + bytes([10])):
             raise ValueError('Release signature contents disagree')
     observed = []
     for path in site.rglob('*'):

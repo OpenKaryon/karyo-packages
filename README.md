@@ -47,8 +47,12 @@ publication signature, public identity, expiry and the 950 MB site budget.
 
 Each publication uses a new `apt-YYYYMMDD.N` release. Upload the complete reviewed
 `site.tar` and corresponding source assets before dispatching **Deploy archive**.
-Source companions preserve upstream notices, corresponding source and downstream
-patches; the signed source index describes the exact files and hashes.
+The APT source companion maps the exact archive packages and preserves own
+snapshots, downstream source closures, required Debian sources and upstream
+notices. The separate keyring source snapshot covers the added data package.
+Original vendor source-view and reproduction limits remain documented. The
+signed source index describes the exact files and hashes; unrelated ISO base
+sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
 publications retain older packages and by-hash indexes for cached clients.
 

@@ -20,9 +20,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
           path: site
+          include-hidden-files: true
+          retention-days: 1
   deploy:
     needs: verify
     runs-on: ubuntu-latest
