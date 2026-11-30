@@ -1,21 +1,16 @@
 {
   "schema": 1,
-  "release_tag": "apt-20261129.1",
+  "release_tag": "apt-20261130.1",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
-  "publication_sha256": "7dafc35b8788287114ba0085f3c4a43097b2b023fe1b9191a3e4afd6ec41c9d7",
-  "site_tar_sha256": "ca3684280c5af865d3d44da00cb5de4653dca3dc881ad1c7060761d54f5da4f7",
-  "valid_until": "2026-12-29T17:10:28+00:00",
+  "publication_sha256": "f1c5a378313e037e6be267f4d726057c26766386330ac54a31dccf73cfbdad67",
+  "site_tar_sha256": "2da6e5c371d1e90ee0ed339eb601c0c3939a521b8db818daacacc8bacbed14ce",
+  "valid_until": "2026-12-30T17:39:00+00:00",
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261129.1.tar.gz",
-      "bytes": 284837752,
-      "sha256": "76a13559b1d61c0be7892f83a8e9b89921ef4b9462e97a65b1a2ffff5af67876"
-    },
-    {
-      "file": "karyo-linux-archive-keyring-source-86fe93db8c915b3d6b2127f4a6e1f4a3039fcf55.tar.gz",
-      "bytes": 240757,
-      "sha256": "7413cd7a969b24c0ceb007f7406e393f499a5f60d4236af813eda1e43bd04567"
+      "file": "karyo-linux-apt-sources-20261130.1.tar.gz",
+      "bytes": 219021170,
+      "sha256": "e44aed1c9c7a2afacd8b1431a95a72b3556e0bc202c0b6c47f63729d458e5402"
     }
   ]
 }

@@ -11,8 +11,11 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The first publication contains 86 packages; Debian and Ubuntu passed native
-HTTPS signature, by-hash and data-only keyring install/reinstall/purge checks.
+The current replacement publication contains 80 packages, including 60 own
+packages rebuilt from current source exports. Debian and Ubuntu consumers check
+signatures, by-hash indexes, exact package candidates and data-only keyring
+install/reinstall/purge. The current signed site and release identify the exact
+cohort; earlier verification does not replace checks of a new publication.
 This qualifies archive delivery, not a Debian system upgrade on Ubuntu.
 
 ## Public identity
@@ -33,7 +36,7 @@ hash. After verifying the certificate and initial package, install it with
 native APT, then explicitly copy its source example:
 
 ```sh
-sudo apt install ./karyo-archive-keyring_2026.11.29-1_amd64.deb
+sudo apt install ./karyo-archive-keyring_2026.11.29-2_amd64.deb
 sudo install -m 0644 /usr/share/doc/karyo-archive-keyring/examples/karyo.sources \
   /etc/apt/sources.list.d/karyo.sources
 sudo apt update
@@ -44,7 +47,7 @@ extract the example from the same already verified package and activate it:
 
 ```sh
 example_dir=$(mktemp -d)
-dpkg-deb --extract ./karyo-archive-keyring_2026.11.29-1_amd64.deb "$example_dir"
+dpkg-deb --extract ./karyo-archive-keyring_2026.11.29-2_amd64.deb "$example_dir"
 sudo install -m 0644 "$example_dir/usr/share/doc/karyo-archive-keyring/examples/karyo.sources" \
   /etc/apt/sources.list.d/karyo.sources
 sudo apt update
@@ -65,12 +68,18 @@ Each publication uses a new `apt-YYYYMMDD.N` release. Upload the complete review
 `site.tar` and corresponding source assets before dispatching **Deploy archive**.
 The APT source companion maps the exact archive packages and preserves own
 snapshots, downstream source closures, required Debian sources and upstream
-notices. The separate keyring source snapshot covers the added data package.
+notices. The complete companion includes the public keyring data package source.
 Original vendor source-view and reproduction limits remain documented. The
 signed source index describes the exact files and hashes; unrelated ISO base
 sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
-publications retain older packages and by-hash indexes for cached clients.
+publications normally retain older packages and by-hash indexes for cached
+clients. The replacement publication intentionally withdraws the previous pool
+and source assets after verification. Refresh with `apt update` before package
+installation; cached binary or hashed-index URLs from that cohort can disappear.
+Legacy optional integration configuration requires explicit administrator
+migration before profile-runtime upgrades. This publication does not migrate
+or remove user data and does not qualify an installed-system runtime upgrade.
 
 Release metadata expires after 30 days. Refresh locally and redeploy no later
 than day 21 even when package versions do not change. **Check archive expiry**
