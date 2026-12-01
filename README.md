@@ -11,8 +11,10 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The current replacement publication contains 80 packages, including 60 own
-packages rebuilt from current source exports. Debian and Ubuntu consumers check
+The current publication contains 125 binary artifacts, with 81 current package
+candidates and 45 newly rebuilt desktop components. Earlier clean package versions
+and their corresponding sources remain available for cached clients. Debian and
+Ubuntu consumers check
 signatures, by-hash indexes, exact package candidates and data-only keyring
 install/reinstall/purge. The current signed site and release identify the exact
 cohort; earlier verification does not replace checks of a new publication.
@@ -74,9 +76,10 @@ signed source index describes the exact files and hashes; unrelated ISO base
 sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
 publications normally retain older packages and by-hash indexes for cached
-clients. The replacement publication intentionally withdraws the previous pool
-and source assets after verification. Refresh with `apt update` before package
-installation; cached binary or hashed-index URLs from that cohort can disappear.
+clients. The earlier replacement withdrew its superseded legacy pool after
+verification.
+The current publication retains that clean cohort and its hashed indexes. Refresh
+with `apt update` to select the newest desktop versions.
 Legacy optional integration configuration requires explicit administrator
 migration before profile-runtime upgrades. This publication does not migrate
 or remove user data and does not qualify an installed-system runtime upgrade.
