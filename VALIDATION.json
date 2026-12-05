@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "matched compositor publication prepared; local signed delivery passed; online acceptance pending",
+  "status": "matched compositor archive published; native local and anonymous HTTPS delivery acceptance passed",
   "date": "2026-12-05",
   "base_url": "https://openkaryon.github.io/karyo-packages/apt/",
   "hosting_repository": "https://github.com/OpenKaryon/karyo-packages",
@@ -88,5 +88,31 @@
     "private_or_personal_findings": 0,
     "scope": "Previously built native source package, exact original byte reuse; no new compositor compilation claim"
   },
-  "prior_cleanup_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/4001b37121fd830ea9d60307e663163d99fa577e/VALIDATION.json"
+  "prior_cleanup_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/4001b37121fd830ea9d60307e663163d99fa577e/VALIDATION.json",
+  "deployment_run": "https://github.com/OpenKaryon/karyo-packages/actions/runs/47549271515",
+  "deployment_source_revision": "e185f9b229cfbb7953621a46189d554e5fafc449",
+  "native_https": [
+    {
+      "base": "debian",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    },
+    {
+      "base": "ubuntu",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    }
+  ],
+  "source_availability_anonymous_https": "passed; complete asset byte count and SHA256 verified",
+  "online_nonbinary_files_sha256_verified": 24,
+  "server_asset_sizes_and_sha256_match": true,
+  "preceding_clean_publication_retained": "apt-20261205.1"
 }
