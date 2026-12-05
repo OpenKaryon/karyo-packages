@@ -11,13 +11,12 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The current publication contains 125 binary artifacts, with 81 current package
-candidates and 45 newly rebuilt desktop components. Earlier clean package versions
-and their corresponding sources remain available for cached clients. Debian and
-Ubuntu consumers check
-signatures, by-hash indexes, exact package candidates and data-only keyring
-install/reinstall/purge. The current signed site and release identify the exact
-cohort; earlier verification does not replace checks of a new publication.
+The current replacement publication contains 84 exact package and architecture
+variants: 64 own packages rebuilt from current public source and 20 unchanged
+third-party variants. Superseded own package versions, source snapshots and
+indexes are excluded. Debian and Ubuntu consumers check signatures, by-hash
+indexes, exact candidates and data-only keyring install/reinstall/purge. The
+signed site and release identify the exact cohort and verification scope.
 This qualifies archive delivery, not a Debian system upgrade on Ubuntu.
 
 ## Public identity
@@ -38,7 +37,7 @@ hash. After verifying the certificate and initial package, install it with
 native APT, then explicitly copy its source example:
 
 ```sh
-sudo apt install ./karyo-archive-keyring_2026.11.29-2_amd64.deb
+sudo apt install ./karyo-archive-keyring_2026.11.29-3_amd64.deb
 sudo install -m 0644 /usr/share/doc/karyo-archive-keyring/examples/karyo.sources \
   /etc/apt/sources.list.d/karyo.sources
 sudo apt update
@@ -49,7 +48,7 @@ extract the example from the same already verified package and activate it:
 
 ```sh
 example_dir=$(mktemp -d)
-dpkg-deb --extract ./karyo-archive-keyring_2026.11.29-2_amd64.deb "$example_dir"
+dpkg-deb --extract ./karyo-archive-keyring_2026.11.29-3_amd64.deb "$example_dir"
 sudo install -m 0644 "$example_dir/usr/share/doc/karyo-archive-keyring/examples/karyo.sources" \
   /etc/apt/sources.list.d/karyo.sources
 sudo apt update
@@ -76,10 +75,11 @@ signed source index describes the exact files and hashes; unrelated ISO base
 sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
 publications normally retain older packages and by-hash indexes for cached
-clients. The earlier replacement withdrew its superseded legacy pool after
-verification.
-The current publication retains that clean cohort and its hashed indexes. Refresh
-with `apt update` to select the newest desktop versions.
+clients. This replacement excludes the superseded own cohort; the corresponding
+earlier release assets are withdrawn after online acceptance. Refresh with
+`apt update` before installing packages, since cached URLs from those publications
+can disappear. Original third-party binaries, source views and notices remain
+unchanged.
 Legacy optional integration configuration requires explicit administrator
 migration before profile-runtime upgrades. This publication does not migrate
 or remove user data and does not qualify an installed-system runtime upgrade.
