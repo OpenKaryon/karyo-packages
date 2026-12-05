@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "replacement prepared; isolated local delivery acceptance passed; online acceptance pending",
+  "status": "published replacement development archive; native local and anonymous HTTPS delivery acceptance passed",
   "date": "2026-12-05",
   "base_url": "https://openkaryon.github.io/karyo-packages/apt/",
   "hosting_repository": "https://github.com/OpenKaryon/karyo-packages",
@@ -50,8 +50,54 @@
   "scope_limits": [
     "Development archive delivery; no new installer, desktop runtime or hardware acceptance",
     "Ubuntu delivery check does not qualify Debian desktop packages for Ubuntu installation",
-    "No ISO was rebuilt in this publication",
-    "Superseded release withdrawal and online verification are recorded after deployment"
+    "No ISO was rebuilt in this publication"
   ],
-  "private_keys_in_github_or_ci": false
+  "private_keys_in_github_or_ci": false,
+  "deployment_run": "https://github.com/OpenKaryon/karyo-packages/actions/runs/47542738254",
+  "deployment_source_revision": "77611e3c4146a6ebdd4d1093af3318016ba521ea",
+  "native_https": [
+    {
+      "base": "debian",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    },
+    {
+      "base": "ubuntu",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    }
+  ],
+  "source_availability_anonymous_https": "passed; exact full asset byte count and SHA256 verified",
+  "online_nonbinary_files_sha256_verified": 22,
+  "server_asset_sizes_and_sha256_match": true,
+  "superseded_assets_withdrawn": [
+    {
+      "release": "apt-20261130.1",
+      "name": "karyo-linux-apt-sources-20261130.1.tar.gz",
+      "sha256": "e44aed1c9c7a2afacd8b1431a95a72b3556e0bc202c0b6c47f63729d458e5402"
+    },
+    {
+      "release": "apt-20261130.1",
+      "name": "site.tar",
+      "sha256": "2da6e5c371d1e90ee0ed339eb601c0c3939a521b8db818daacacc8bacbed14ce"
+    },
+    {
+      "release": "apt-20261201.1",
+      "name": "site.tar",
+      "sha256": "7bd56f0ba15dd14bca1d9b66e8a9aa6043fd0c765610b6c37721a56523459e97"
+    },
+    {
+      "release": "apt-20261201.1",
+      "name": "karyo-linux-apt-sources-20261201.1.tar.gz",
+      "sha256": "dd34d6cbd1cbd787c68347b5fd9b2afdc1fc690b8e01a16820a8eb80caccaf0e"
+    }
+  ]
 }
