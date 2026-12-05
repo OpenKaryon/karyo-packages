@@ -11,13 +11,17 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The current replacement publication contains 84 exact package and architecture
-variants: 64 own packages rebuilt from current public source and 20 unchanged
-third-party variants. Superseded own package versions, source snapshots and
-indexes are excluded. Debian and Ubuntu consumers check signatures, by-hash
-indexes, exact candidates and data-only keyring install/reinstall/purge. The
-signed site and release identify the exact cohort and verification scope.
-This qualifies archive delivery, not a Debian system upgrade on Ubuntu.
+The current publication contains 85 exact artifacts and 84 current package
+candidates. The 64 own packages retain the verified clean public-source builds.
+The current compositor matches both image recipes and supplies their temporary
+desktop protocol. Its preceding clean version and indexes remain available for
+cached clients. The source companion binds both compositor versions to their
+original source-package inputs, ordered patches and native build records.
+
+Debian and Ubuntu consumers check signatures, by-hash indexes, exact candidates
+and data-only keyring install/reinstall/purge. The signed site and release define
+the exact cohort and observed scope. This qualifies archive delivery, not a
+Debian system upgrade on Ubuntu.
 
 ## Public identity
 
@@ -74,12 +78,11 @@ Original vendor source-view and reproduction limits remain documented. The
 signed source index describes the exact files and hashes; unrelated ISO base
 sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
-publications normally retain older packages and by-hash indexes for cached
-clients. This replacement excludes the superseded own cohort; the corresponding
-earlier release assets are withdrawn after online acceptance. Refresh with
-`apt update` before installing packages, since cached URLs from those publications
-can disappear. Original third-party binaries, source views and notices remain
-unchanged.
+publications retain preceding clean packages and by-hash indexes for cached
+clients. Earlier affected own cohorts were withdrawn after replacement
+verification. This update keeps the preceding clean compositor and its source
+binding. Refresh with `apt update` before installing packages. Original
+third-party attribution, source views and reproduction limits remain intact.
 Legacy optional integration configuration requires explicit administrator
 migration before profile-runtime upgrades. This publication does not migrate
 or remove user data and does not qualify an installed-system runtime upgrade.
