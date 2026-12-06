@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "source-only DE fixture correction prepared; local delivery passed; online acceptance pending",
+  "status": "source-only DE fixture correction published; local and anonymous HTTPS delivery acceptance passed",
   "date": "2026-12-06",
   "base_url": "https://openkaryon.github.io/karyo-packages/apt/",
   "hosting_repository": "https://github.com/OpenKaryon/karyo-packages",
@@ -74,6 +74,18 @@
       "release": "apt-20261201.1",
       "name": "karyo-linux-apt-sources-20261201.1.tar.gz",
       "sha256": "dd34d6cbd1cbd787c68347b5fd9b2afdc1fc690b8e01a16820a8eb80caccaf0e"
+    },
+    {
+      "release": "apt-20261205.1",
+      "name": "karyo-linux-apt-sources-20261205.1.tar.gz",
+      "sha256": "be1a8b81b6a64f877cc8449e3ba2ce8b1d7a1f2304068429f32625d3f13e6f23",
+      "anonymous_original_download_status": 404
+    },
+    {
+      "release": "apt-20261205.2",
+      "name": "karyo-linux-apt-sources-20261205.2.tar.gz",
+      "sha256": "d95380000ce1fb397f69f2b74688709c907c5b267ee039ffec8b75539e15304f",
+      "anonymous_original_download_status": 404
     }
   ],
   "current_candidates": 84,
@@ -99,5 +111,34 @@
     "original_and_corrected_source_identities_explicit": true,
     "iso_rebuild_required": false
   },
-  "prior_publication_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/0c9201b97bf68182fff025d3ea170af4b791cf9c/VALIDATION.json"
+  "prior_publication_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/0c9201b97bf68182fff025d3ea170af4b791cf9c/VALIDATION.json",
+  "deployment_run": "https://github.com/OpenKaryon/karyo-packages/actions/runs/47646510669",
+  "deployment_source_revision": "870b85c2d8b6a3cd2443d93f41978f36424299f2",
+  "native_https": [
+    {
+      "base": "debian",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    },
+    {
+      "base": "ubuntu",
+      "status": "passed",
+      "keyring_version": "2026.11.29-3",
+      "exact_candidates_verified": 84,
+      "signatures_and_by_hash": "passed",
+      "keyring_install_reinstall_purge": "passed",
+      "signature_bypass": false
+    }
+  ],
+  "source_availability_anonymous_https": "passed; complete asset byte count and SHA256 verified",
+  "online_nonbinary_files_sha256_verified": 24,
+  "server_asset_sizes_and_sha256_match": true,
+  "preceding_binary_and_site_artifacts_retained": [
+    "apt-20261205.1",
+    "apt-20261205.2"
+  ]
 }

@@ -20,9 +20,9 @@ Original build receipts, other projects and third-party source views remain
 unchanged. The source qualification is in `DE_SOURCE_TEST_FIXTURES.json` inside
 the corresponding-source companion.
 
-Fresh Debian and Ubuntu consumers passed local signature, by-hash, exact
-candidate and data-only keyring lifecycle checks. Online delivery of this
-source-only successor is checked after deployment. This qualifies archive
+Fresh Debian and Ubuntu consumers passed local and anonymous HTTPS signature,
+by-hash, exact candidate and data-only keyring lifecycle checks. The complete
+source companion was downloaded anonymously and its SHA256 matched. This qualifies archive
 delivery, not a Debian system upgrade on Ubuntu.
 
 ## Public identity
@@ -83,7 +83,8 @@ Never modify a binary at an already published package/version path. Subsequent
 publications retain preceding clean packages and by-hash indexes for cached
 clients. Earlier affected own cohorts were withdrawn after replacement
 verification. This update keeps both compositor versions and their source bindings.
-Superseded source assets are withdrawn only after the replacement is verified. Refresh with `apt update` before installing packages. Original
+The two affected predecessor source assets were withdrawn after replacement
+verification; their binary and site artifacts remain available. Refresh with `apt update` before installing packages. Original
 third-party attribution, source views and reproduction limits remain intact.
 Legacy optional integration configuration requires explicit administrator
 migration before profile-runtime upgrades. This publication does not migrate
