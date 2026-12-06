@@ -12,16 +12,18 @@ Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
 The current publication contains 85 exact artifacts and 84 current package
-candidates. The 64 own packages retain the verified clean public-source builds.
-The current compositor matches both image recipes and supplies their temporary
-desktop protocol. Its preceding clean version and indexes remain available for
-cached clients. The source companion binds both compositor versions to their
-original source-package inputs, ordered patches and native build records.
+candidates. Their binary bytes, versions and signed APT indexes are unchanged.
+The source companion replaces two DE test fixtures with neutral data and
+records both the original build input and the corrected source snapshot. It
+does not claim that existing binaries were rebuilt from the corrected snapshot.
+Original build receipts, other projects and third-party source views remain
+unchanged. The source qualification is in `DE_SOURCE_TEST_FIXTURES.json` inside
+the corresponding-source companion.
 
-Debian and Ubuntu consumers check signatures, by-hash indexes, exact candidates
-and data-only keyring install/reinstall/purge. The signed site and release define
-the exact cohort and observed scope. This qualifies archive delivery, not a
-Debian system upgrade on Ubuntu.
+Fresh Debian and Ubuntu consumers passed local signature, by-hash, exact
+candidate and data-only keyring lifecycle checks. Online delivery of this
+source-only successor is checked after deployment. This qualifies archive
+delivery, not a Debian system upgrade on Ubuntu.
 
 ## Public identity
 
@@ -80,8 +82,8 @@ sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
 publications retain preceding clean packages and by-hash indexes for cached
 clients. Earlier affected own cohorts were withdrawn after replacement
-verification. This update keeps the preceding clean compositor and its source
-binding. Refresh with `apt update` before installing packages. Original
+verification. This update keeps both compositor versions and their source bindings.
+Superseded source assets are withdrawn only after the replacement is verified. Refresh with `apt update` before installing packages. Original
 third-party attribution, source views and reproduction limits remain intact.
 Legacy optional integration configuration requires explicit administrator
 migration before profile-runtime upgrades. This publication does not migrate

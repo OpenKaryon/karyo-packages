@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "release_tag": "apt-20261205.2",
+  "release_tag": "apt-20261205.3",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
-  "publication_sha256": "8bd5ddb3bc865a81df44631e21e8a065cbfeedf59d87cafa532656103b35383c",
-  "site_tar_sha256": "688dc0fa26d3fc088b1cd681a98304c2c4094b4897dccdf6a419f59cffb97b1b",
+  "publication_sha256": "9edfdd302898e47bff8d9238a2fcdb4570e6902e227f182ef7ccd56d9a7502c6",
+  "site_tar_sha256": "20c4c1009749d43815060535e2ef7bac051ec699bc3ce0c999ef28b7e5852d81",
   "valid_until": "2027-01-04T16:53:32+00:00",
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261205.2.tar.gz",
-      "sha256": "d95380000ce1fb397f69f2b74688709c907c5b267ee039ffec8b75539e15304f",
-      "bytes": 219878830
+      "file": "karyo-linux-apt-sources-20261205.3.tar.gz",
+      "sha256": "22a18c451e245e280d76b8799af9835fdfdcc20d27caf71112c030bf926f1c48",
+      "bytes": 219525497
     }
   ]
 }

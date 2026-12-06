@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "status": "matched compositor archive published; native local and anonymous HTTPS delivery acceptance passed",
-  "date": "2026-12-05",
+  "status": "source-only DE fixture correction prepared; local delivery passed; online acceptance pending",
+  "date": "2026-12-06",
   "base_url": "https://openkaryon.github.io/karyo-packages/apt/",
   "hosting_repository": "https://github.com/OpenKaryon/karyo-packages",
-  "release": "https://github.com/OpenKaryon/karyo-packages/releases/tag/apt-20261205.2",
+  "release": "https://github.com/OpenKaryon/karyo-packages/releases/tag/apt-20261205.3",
   "binary_packages": 85,
-  "own_packages_rebuilt": 64,
-  "site_bytes": 424684522,
+  "own_packages_rebuilt": 0,
+  "site_bytes": 424684484,
   "site_tar_bytes": 424908800,
-  "site_tar_sha256": "688dc0fa26d3fc088b1cd681a98304c2c4094b4897dccdf6a419f59cffb97b1b",
-  "publication_sha256": "8bd5ddb3bc865a81df44631e21e8a065cbfeedf59d87cafa532656103b35383c",
+  "site_tar_sha256": "20c4c1009749d43815060535e2ef7bac051ec699bc3ce0c999ef28b7e5852d81",
+  "publication_sha256": "9edfdd302898e47bff8d9238a2fcdb4570e6902e227f182ef7ccd56d9a7502c6",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
   "uid": "Karyo Linux Archive Signing",
@@ -20,12 +20,12 @@
   "refresh_by_day": 21,
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261205.2.tar.gz",
-      "sha256": "d95380000ce1fb397f69f2b74688709c907c5b267ee039ffec8b75539e15304f",
-      "bytes": 219878830
+      "file": "karyo-linux-apt-sources-20261205.3.tar.gz",
+      "sha256": "22a18c451e245e280d76b8799af9835fdfdcc20d27caf71112c030bf926f1c48",
+      "bytes": 219525497
     }
   ],
-  "source_companion_readback_files": 1587,
+  "source_companion_readback_files": 1588,
   "binary_source_bindings": 85,
   "local_native_delivery": [
     {
@@ -89,30 +89,15 @@
     "scope": "Previously built native source package, exact original byte reuse; no new compositor compilation claim"
   },
   "prior_cleanup_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/4001b37121fd830ea9d60307e663163d99fa577e/VALIDATION.json",
-  "deployment_run": "https://github.com/OpenKaryon/karyo-packages/actions/runs/47549271515",
-  "deployment_source_revision": "e185f9b229cfbb7953621a46189d554e5fafc449",
-  "native_https": [
-    {
-      "base": "debian",
-      "status": "passed",
-      "keyring_version": "2026.11.29-3",
-      "exact_candidates_verified": 84,
-      "signatures_and_by_hash": "passed",
-      "keyring_install_reinstall_purge": "passed",
-      "signature_bypass": false
-    },
-    {
-      "base": "ubuntu",
-      "status": "passed",
-      "keyring_version": "2026.11.29-3",
-      "exact_candidates_verified": 84,
-      "signatures_and_by_hash": "passed",
-      "keyring_install_reinstall_purge": "passed",
-      "signature_bypass": false
-    }
-  ],
-  "source_availability_anonymous_https": "passed; complete asset byte count and SHA256 verified",
-  "online_nonbinary_files_sha256_verified": 24,
-  "server_asset_sizes_and_sha256_match": true,
-  "preceding_clean_publication_retained": "apt-20261205.1"
+  "source_only_update": {
+    "changed_de_test_files": 2,
+    "corrected_de_snapshot": "72ebec48d55102a92176664cc4fb5d4a307128be",
+    "affected_de_source_bindings": 47,
+    "binary_packages_rebuilt": false,
+    "all_binary_bytes_and_signed_apt_indexes_unchanged": true,
+    "original_build_receipts_preserved": true,
+    "original_and_corrected_source_identities_explicit": true,
+    "iso_rebuild_required": false
+  },
+  "prior_publication_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/0c9201b97bf68182fff025d3ea170af4b791cf9c/VALIDATION.json"
 }
