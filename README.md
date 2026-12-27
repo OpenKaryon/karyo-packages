@@ -11,19 +11,17 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The current publication contains 85 exact artifacts and 84 current package
-candidates. Their binary bytes, versions and signed APT indexes are unchanged.
-The source companion replaces two DE test fixtures with neutral data and
-records both the original build input and the corrected source snapshot. It
-does not claim that existing binaries were rebuilt from the corrected snapshot.
-Original build receipts, other projects and third-party source views remain
-unchanged. The source qualification is in `DE_SOURCE_TEST_FIXTURES.json` inside
-the corresponding-source companion.
+The current publication selects 84 package candidates. Files reuses the name
+header image across tabs and windows. Camera follows the desktop text palette
+when showing status messages. Archive and its optional RAR integration move
+with Files to maintain their exact version dependencies. All four packages
+use version `0.1.0-4+20261227.2`. The other 80 candidates are unchanged.
 
-Fresh Debian and Ubuntu consumers passed local and anonymous HTTPS signature,
-by-hash, exact candidate and data-only keyring lifecycle checks. The complete
-source companion was downloaded anonymously and its SHA256 matched. This qualifies archive
-delivery, not a Debian system upgrade on Ubuntu.
+The [source archive](https://github.com/OpenKaryon/karyo-packages/releases/download/apt-20261227.2/karyo-linux-apt-sources-20261227.2.tar.gz)
+maps all 89 binary artifacts to their build inputs. It includes the four
+release recipes, the version adjustment applied to the exported Builder
+recipes and the updated DE source. Earlier qualifications apply to their
+original builds. See `BUILD_FROM_SOURCE.md` for details.
 
 ## Public identity
 
@@ -81,14 +79,10 @@ signed source index describes the exact files and hashes; unrelated ISO base
 sources are not an input of this package publication.
 Never modify a binary at an already published package/version path. Subsequent
 publications retain preceding clean packages and by-hash indexes for cached
-clients. Earlier affected own cohorts were withdrawn after replacement
-verification. This update keeps both compositor versions and their source bindings.
-The two affected predecessor source assets were withdrawn after replacement
-verification; their binary and site artifacts remain available. Refresh with `apt update` before installing packages. Original
-third-party attribution, source views and reproduction limits remain intact.
-Legacy optional integration configuration requires explicit administrator
-migration before profile-runtime upgrades. This publication does not migrate
-or remove user data and does not qualify an installed-system runtime upgrade.
+clients. Refresh cached indexes with `apt update`. Check the proposed package
+changes before upgrading. Existing display manager settings can override the
+distribution defaults. Legacy optional integration configuration requires
+explicit administrator migration before profile-runtime upgrades.
 
 Release metadata expires after 30 days. Refresh locally and redeploy no later
 than day 21 even when package versions do not change. **Check archive expiry**

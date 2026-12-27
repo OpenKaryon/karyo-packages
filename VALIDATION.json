@@ -1,124 +1,39 @@
 {
   "schema": 1,
-  "status": "source-only DE fixture correction published; local and anonymous HTTPS delivery acceptance passed",
-  "date": "2026-12-06",
-  "base_url": "https://openkaryon.github.io/karyo-packages/apt/",
-  "hosting_repository": "https://github.com/OpenKaryon/karyo-packages",
-  "release": "https://github.com/OpenKaryon/karyo-packages/releases/tag/apt-20261205.3",
-  "binary_packages": 85,
-  "own_packages_rebuilt": 0,
-  "site_bytes": 424684484,
-  "site_tar_bytes": 424908800,
-  "site_tar_sha256": "20c4c1009749d43815060535e2ef7bac051ec699bc3ce0c999ef28b7e5852d81",
-  "publication_sha256": "9edfdd302898e47bff8d9238a2fcdb4570e6902e227f182ef7ccd56d9a7502c6",
+  "status": "Signed development update verified locally",
+  "release_tag": "apt-20261227.2",
+  "previous": "apt-20261205.3",
+  "packages": 89,
+  "indexed_package_variants": 84,
+  "own_packages_rebuilt": 4,
+  "site_bytes": 425537506,
+  "site_tar_bytes": 425779200,
+  "site_tar_sha256": "e79c043482d68854b5116a28f36d65397e794ed4f5d751c9686d2ea7f04906c8",
+  "publication_sha256": "8adacea25bf702f9e50e556ee6bdcd1e4d652bed46f36b4338688be3d0e75d90",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
   "uid": "Karyo Linux Archive Signing",
   "email": null,
-  "release_valid_until": "2027-01-04T16:53:32+00:00",
+  "release_valid_until": "2027-01-26T17:21:06+00:00",
   "release_validity_days": 30,
   "refresh_by_day": 21,
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261205.3.tar.gz",
-      "sha256": "22a18c451e245e280d76b8799af9835fdfdcc20d27caf71112c030bf926f1c48",
-      "bytes": 219525497
+      "file": "karyo-linux-apt-sources-20261227.2.tar.gz",
+      "sha256": "9f08cbb56080c9bc85c2af9dd243e1816b349591c84a1768b9c23ad6c5c42d6e",
+      "bytes": 227491897
     }
   ],
-  "source_companion_readback_files": 1588,
-  "binary_source_bindings": 85,
+  "source_companion_readback_files": 1604,
+  "binary_source_bindings": 89,
+  "sources": {
+    "karyo-de": "ec788d59f6f53255e14f91a2381f7fdf44f769c3",
+    "karyo-builder": "03deb0c77c01a576bbcd6fe10e988348d5ee340e"
+  },
   "local_native_delivery": [
     {
       "base": "debian",
       "status": "passed",
-      "mode": "isolated local delivery",
-      "exact_candidates_verified": 84,
-      "scope": "Signatures, native APT by-hash and all exact candidates, keyring install/reinstall/purge"
-    },
-    {
-      "base": "ubuntu",
-      "status": "passed",
-      "mode": "isolated local delivery",
-      "exact_candidates_verified": 84,
-      "scope": "Signatures, native APT by-hash and all exact candidates, keyring install/reinstall/purge"
-    }
-  ],
-  "content_review": {
-    "own_source_snapshots": 3,
-    "own_source_and_binary_findings": 0,
-    "upstream_original_notices_and_test_inputs": "unchanged; separately reviewed matches are not local configuration"
-  },
-  "scope_limits": [
-    "Development archive delivery; no new installer, desktop runtime or hardware acceptance",
-    "Ubuntu delivery check does not qualify Debian desktop packages for Ubuntu installation",
-    "No ISO was rebuilt in this publication"
-  ],
-  "private_keys_in_github_or_ci": false,
-  "superseded_assets_withdrawn": [
-    {
-      "release": "apt-20261130.1",
-      "name": "karyo-linux-apt-sources-20261130.1.tar.gz",
-      "sha256": "e44aed1c9c7a2afacd8b1431a95a72b3556e0bc202c0b6c47f63729d458e5402"
-    },
-    {
-      "release": "apt-20261130.1",
-      "name": "site.tar",
-      "sha256": "2da6e5c371d1e90ee0ed339eb601c0c3939a521b8db818daacacc8bacbed14ce"
-    },
-    {
-      "release": "apt-20261201.1",
-      "name": "site.tar",
-      "sha256": "7bd56f0ba15dd14bca1d9b66e8a9aa6043fd0c765610b6c37721a56523459e97"
-    },
-    {
-      "release": "apt-20261201.1",
-      "name": "karyo-linux-apt-sources-20261201.1.tar.gz",
-      "sha256": "dd34d6cbd1cbd787c68347b5fd9b2afdc1fc690b8e01a16820a8eb80caccaf0e"
-    },
-    {
-      "release": "apt-20261205.1",
-      "name": "karyo-linux-apt-sources-20261205.1.tar.gz",
-      "sha256": "be1a8b81b6a64f877cc8449e3ba2ce8b1d7a1f2304068429f32625d3f13e6f23",
-      "anonymous_original_download_status": 404
-    },
-    {
-      "release": "apt-20261205.2",
-      "name": "karyo-linux-apt-sources-20261205.2.tar.gz",
-      "sha256": "d95380000ce1fb397f69f2b74688709c907c5b267ee039ffec8b75539e15304f",
-      "anonymous_original_download_status": 404
-    }
-  ],
-  "current_candidates": 84,
-  "retained_clean_compositor_versions": 1,
-  "own_packages_reused_from_verified_clean_cohort": 64,
-  "third_party_current_or_retained_variants": 21,
-  "compositor_update": {
-    "package": "labwc",
-    "version": "0.8.3-1+karyo13",
-    "sha256": "5302b52ab2ae8a5bdfecaaba0cd05831a5d94e92bca0a6e808ace653b7adaf45",
-    "ordered_patches_match_current_public_de": 13,
-    "private_or_personal_findings": 0,
-    "scope": "Previously built native source package, exact original byte reuse; no new compositor compilation claim"
-  },
-  "prior_cleanup_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/4001b37121fd830ea9d60307e663163d99fa577e/VALIDATION.json",
-  "source_only_update": {
-    "changed_de_test_files": 2,
-    "corrected_de_snapshot": "72ebec48d55102a92176664cc4fb5d4a307128be",
-    "affected_de_source_bindings": 47,
-    "binary_packages_rebuilt": false,
-    "all_binary_bytes_and_signed_apt_indexes_unchanged": true,
-    "original_build_receipts_preserved": true,
-    "original_and_corrected_source_identities_explicit": true,
-    "iso_rebuild_required": false
-  },
-  "prior_publication_evidence": "https://github.com/OpenKaryon/karyo-packages/blob/0c9201b97bf68182fff025d3ea170af4b791cf9c/VALIDATION.json",
-  "deployment_run": "https://github.com/OpenKaryon/karyo-packages/actions/runs/47646510669",
-  "deployment_source_revision": "870b85c2d8b6a3cd2443d93f41978f36424299f2",
-  "native_https": [
-    {
-      "base": "debian",
-      "status": "passed",
-      "keyring_version": "2026.11.29-3",
       "exact_candidates_verified": 84,
       "signatures_and_by_hash": "passed",
       "keyring_install_reinstall_purge": "passed",
@@ -127,18 +42,28 @@
     {
       "base": "ubuntu",
       "status": "passed",
-      "keyring_version": "2026.11.29-3",
       "exact_candidates_verified": 84,
       "signatures_and_by_hash": "passed",
       "keyring_install_reinstall_purge": "passed",
       "signature_bypass": false
     }
   ],
-  "source_availability_anonymous_https": "passed; complete asset byte count and SHA256 verified",
-  "online_nonbinary_files_sha256_verified": 24,
-  "server_asset_sizes_and_sha256_match": true,
-  "preceding_binary_and_site_artifacts_retained": [
-    "apt-20261205.1",
-    "apt-20261205.2"
-  ]
+  "debian_upgrade": {
+    "base": "Debian 13 containers",
+    "actual_packages": [
+      "karyo-archive",
+      "karyo-archive-rar",
+      "karyo-files",
+      "karyo-camera"
+    ],
+    "removals": 0,
+    "apt_check": "passed",
+    "dpkg_audit": "passed",
+    "from_versions": [
+      "0.1.0-4",
+      "0.1.0-4+20261227.1"
+    ],
+    "target_version": "0.1.0-4+20261227.2"
+  },
+  "scope": "Ubuntu transport only. Full installed desktop upgrades and new ISO builds were outside this check."
 }
