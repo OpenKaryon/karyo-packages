@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "Signed development update verified locally",
+  "status": "Signed development update verified locally and over HTTPS",
   "release_tag": "apt-20261227.2",
   "previous": "apt-20261205.3",
   "packages": 89,
@@ -65,5 +65,19 @@
     ],
     "target_version": "0.1.0-4+20261227.2"
   },
-  "scope": "Ubuntu transport only. Full installed desktop upgrades and new ISO builds were outside this check."
+  "scope": "Ubuntu transport only. Full installed desktop upgrades and new ISO builds were outside this check.",
+  "public_delivery": {
+    "deployment": "https://github.com/OpenKaryon/karyo-packages/actions/runs/52153624147",
+    "revision": "e8aa60605583e7afbe96e5f73c7df484ddbfd1ee",
+    "manifest_sha256_verified": true,
+    "source_archive_sha256_verified": true,
+    "anonymous_apt_clients": [
+      "Debian 13",
+      "Ubuntu 26.04.1"
+    ],
+    "exact_candidates_per_client": 84,
+    "by_hash": "passed",
+    "keyring_install_reinstall_purge": "passed",
+    "downloaded_package_hashes": "verified for all four updated packages on both clients"
+  }
 }
