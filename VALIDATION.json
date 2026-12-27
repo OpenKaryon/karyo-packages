@@ -1,40 +1,42 @@
 {
   "schema": 1,
-  "status": "Signed development update verified locally and over HTTPS",
-  "release_tag": "apt-20261227.2",
-  "previous": "apt-20261205.3",
-  "packages": 89,
-  "indexed_package_variants": 84,
-  "own_packages_rebuilt": 4,
-  "site_bytes": 425537506,
-  "site_tar_bytes": 425779200,
-  "site_tar_sha256": "e79c043482d68854b5116a28f36d65397e794ed4f5d751c9686d2ea7f04906c8",
-  "publication_sha256": "8adacea25bf702f9e50e556ee6bdcd1e4d652bed46f36b4338688be3d0e75d90",
+  "status": "Signed development update verified locally",
+  "release_tag": "apt-20261228.1",
+  "previous": "apt-20261227.2",
+  "packages": 140,
+  "indexed_package_variants": 87,
+  "own_packages_rebuilt": 67,
+  "new_binaries": 51,
+  "site_bytes": 432394499,
+  "site_tar_bytes": 432742400,
+  "site_tar_sha256": "7a2e316c6fc83a06a06036de6ebac6fd7085314007980d2da9afb86adfe52e12",
+  "publication_sha256": "23273c050e197c89de6c0da9fd94e8bb79ad8d9ab489a7941b01168e02957603",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
   "uid": "Karyo Linux Archive Signing",
   "email": null,
-  "release_valid_until": "2027-01-26T17:21:06+00:00",
+  "release_valid_until": "2027-01-26T21:59:34+00:00",
   "release_validity_days": 30,
   "refresh_by_day": 21,
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261227.2.tar.gz",
-      "sha256": "9f08cbb56080c9bc85c2af9dd243e1816b349591c84a1768b9c23ad6c5c42d6e",
-      "bytes": 227491897
+      "file": "karyo-linux-apt-sources-20261228.1.tar.gz",
+      "sha256": "d952fa9f24025ecb35a973b3292a6403a7100b62778370dd98e5c32e8090e1c9",
+      "bytes": 230848647
     }
   ],
-  "source_companion_readback_files": 1604,
-  "binary_source_bindings": 89,
+  "source_companion_readback_files": 1715,
+  "binary_source_bindings": 140,
   "sources": {
     "karyo-de": "ec788d59f6f53255e14f91a2381f7fdf44f769c3",
-    "karyo-builder": "03deb0c77c01a576bbcd6fe10e988348d5ee340e"
+    "karyo-builder": "a406d96c59ff185177f78742d3365bd4ee7688fb",
+    "karyo-linux": "3385e4efc9f3af48273ab596b415e80f402595a4"
   },
   "local_native_delivery": [
     {
       "base": "debian",
       "status": "passed",
-      "exact_candidates_verified": 84,
+      "exact_candidates_verified": 87,
       "signatures_and_by_hash": "passed",
       "keyring_install_reinstall_purge": "passed",
       "signature_bypass": false
@@ -42,7 +44,7 @@
     {
       "base": "ubuntu",
       "status": "passed",
-      "exact_candidates_verified": 84,
+      "exact_candidates_verified": 87,
       "signatures_and_by_hash": "passed",
       "keyring_install_reinstall_purge": "passed",
       "signature_bypass": false
@@ -51,33 +53,18 @@
   "debian_upgrade": {
     "base": "Debian 13 containers",
     "actual_packages": [
-      "karyo-archive",
-      "karyo-archive-rar",
-      "karyo-files",
-      "karyo-camera"
+      "karyo-calculator",
+      "karyo-clock",
+      "karyo-editor",
+      "karyo-photos"
     ],
     "removals": 0,
     "apt_check": "passed",
     "dpkg_audit": "passed",
     "from_versions": [
-      "0.1.0-4",
-      "0.1.0-4+20261227.1"
+      "0.1.0-4"
     ],
-    "target_version": "0.1.0-4+20261227.2"
+    "target_version": "0.1.0-4+20261227.1"
   },
-  "scope": "Ubuntu transport only. Full installed desktop upgrades and new ISO builds were outside this check.",
-  "public_delivery": {
-    "deployment": "https://github.com/OpenKaryon/karyo-packages/actions/runs/52153624147",
-    "revision": "e8aa60605583e7afbe96e5f73c7df484ddbfd1ee",
-    "manifest_sha256_verified": true,
-    "source_archive_sha256_verified": true,
-    "anonymous_apt_clients": [
-      "Debian 13",
-      "Ubuntu 26.04.1"
-    ],
-    "exact_candidates_per_client": 84,
-    "by_hash": "passed",
-    "keyring_install_reinstall_purge": "passed",
-    "downloaded_package_hashes": "verified for all four updated packages on both clients"
-  }
+  "scope": "Ubuntu transport only. Full installed desktop upgrades and new ISO builds were outside this check."
 }

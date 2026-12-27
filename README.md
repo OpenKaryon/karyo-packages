@@ -11,17 +11,15 @@ packages. Transport verification on Ubuntu does not make Debian packages an
 Ubuntu system upgrade source. Large optional IDE packages remain separate.
 
 The live channel is [available over HTTPS](https://openkaryon.github.io/karyo-packages/).
-The current publication selects 84 package candidates. Files reuses the name
-header image across tabs and windows. Camera follows the desktop text palette
-when showing status messages. Archive and its optional RAR integration move
-with Files to maintain their exact version dependencies. All four packages
-use version `0.1.0-4+20261227.2`. The other 80 candidates are unchanged.
+The current publication selects 87 package variants for Debian 13.
+Both editions use the updated desktop applications, installer, boot palette
+and session tools. The indexes include the new login screen and virtual
+machine controls. Review upgrades with `apt -s upgrade` before applying them.
 
-The [source archive](https://github.com/OpenKaryon/karyo-packages/releases/download/apt-20261227.2/karyo-linux-apt-sources-20261227.2.tar.gz)
-maps all 89 binary artifacts to their build inputs. It includes the four
-release recipes, the version adjustment applied to the exported Builder
-recipes and the updated DE source. Earlier qualifications apply to their
-original builds. See `BUILD_FROM_SOURCE.md` for details.
+The [source archive](https://github.com/OpenKaryon/karyo-packages/releases/download/apt-20261228.1/karyo-linux-apt-sources-20261228.1.tar.gz)
+maps all 140 binary artifacts to their build inputs. Of the 67 rebuilt
+components, 51 use new versions and 16 keep their original published bytes.
+See `BUILD_FROM_SOURCE.md` for dependencies and earlier source qualifications.
 
 ## Public identity
 

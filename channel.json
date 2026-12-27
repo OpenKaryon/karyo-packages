@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "release_tag": "apt-20261227.2",
+  "release_tag": "apt-20261228.1",
   "primary_fingerprint": "D6F59D6D0E6D4AF757A71C2A1C0478E11F9EFA98",
   "signing_fingerprint": "23F172BF23E47170BA549FD9F23745B3D99AF005",
-  "publication_sha256": "8adacea25bf702f9e50e556ee6bdcd1e4d652bed46f36b4338688be3d0e75d90",
-  "site_tar_sha256": "e79c043482d68854b5116a28f36d65397e794ed4f5d751c9686d2ea7f04906c8",
-  "valid_until": "2027-01-26T17:21:06+00:00",
+  "publication_sha256": "23273c050e197c89de6c0da9fd94e8bb79ad8d9ab489a7941b01168e02957603",
+  "site_tar_sha256": "7a2e316c6fc83a06a06036de6ebac6fd7085314007980d2da9afb86adfe52e12",
+  "valid_until": "2027-01-26T21:59:34+00:00",
   "source_assets": [
     {
-      "file": "karyo-linux-apt-sources-20261227.2.tar.gz",
-      "sha256": "9f08cbb56080c9bc85c2af9dd243e1816b349591c84a1768b9c23ad6c5c42d6e",
-      "bytes": 227491897
+      "file": "karyo-linux-apt-sources-20261228.1.tar.gz",
+      "sha256": "d952fa9f24025ecb35a973b3292a6403a7100b62778370dd98e5c32e8090e1c9",
+      "bytes": 230848647
     }
   ]
 }
